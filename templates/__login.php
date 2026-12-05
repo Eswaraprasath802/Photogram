@@ -16,14 +16,14 @@ if ($result) {
 ?>
 
   <main class="form-signin w-100 m-auto">
-    <form method="POST" action="">
+    <form method="POST" action="login.php">
       <div class="d-flex justify-content-center">
         <img class="mb-4"
           src="https://static.vecteezy.com/system/resources/thumbnails/044/315/174/small_2x/adorable-running-ninja-free-png.png"
           alt="Ninja" width="72" height="57">
       </div>
 
-      <h1 class="h3 mb-3 fw-normal">Please sign in</h1>
+      <h1 class="form-signin h3 mb-3 fw-normal">Please sign in</h1>
 
       <div class="form-floating">
         <label for="floatingInput">Email address</label>
